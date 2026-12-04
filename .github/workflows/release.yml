@@ -54,7 +54,8 @@ jobs:
           PKG=$(node -p "require('./package.json').version")
           [ "v$PKG" = "$REF_NAME" ] || { echo "::error::tag $REF_NAME != package.json v$PKG"; exit 1; }
 
-      - run: npm ci
+      # --ignore-scripts: install scripts never run next to the id-token (OIDC publish token mint). prepublishOnly still runs on publish.
+      - run: npm ci --ignore-scripts
 
       # prepublishOnly runs check:no-private-dep → build → test before anything is sent.
       - name: Publish (public, OIDC, provenance)
