@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 — 2026-12-15
 
 **Every tool now carries a title and MCP annotations.** `verify_receipt`, `gdpr_obligation_check`, `autonomy_policy_query` and `ecosystem_digest_latest` are marked read-only and closed-world, so a host can auto-approve them. `mint_action_receipt` is marked as a write that is not destructive. `operate_capability` is marked destructive and open-world (the door can run capabilities such as `erasure.execute`), so a host should always ask. No input or output shape changed.
 
