@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+**Every tool now carries a title and MCP annotations.** `verify_receipt`, `gdpr_obligation_check`, `autonomy_policy_query` and `ecosystem_digest_latest` are marked read-only and closed-world, so a host can auto-approve them. `mint_action_receipt` is marked as a write that is not destructive. `operate_capability` is marked destructive and open-world (the door can run capabilities such as `erasure.execute`), so a host should always ask. No input or output shape changed.
+
+**The server reports the package version.** `McpServer` read a hardcoded `0.2.0`; it now reads `package.json`, so the version a host sees cannot drift from the published one. A new stdio test covers the version and the annotations.
+
+**Node 22 is the minimum.** `engines` was `>=20`; Node 20 is end-of-life and CI already tested only 22 and 26. `@modelcontextprotocol/sdk` lockfile moved to 1.32.2 (range unchanged).
+
 **`operate_capability` accepts the door's compliance write verbs.** Added `workspace.controller.set` (names the controller on the workspace business profile) and `purpose.record` (records a processing purpose with its Art. 6 basis and mints its purpose receipt). Both mint the standard action receipt, so re-verification needs no new family.
 
 **`operate_capability` re-verifies each capability's own receipt family.** `ropa.compile` mints a provenance receipt (`ar.provenance.v1`, body kind `ropa.register.v1`), not an action receipt, and every correct RoPA receipt was reported `match: false`. Provenance receipts record what was produced, not who asked, so the result now carries `actionBound: false` and omits the capability and credential checks instead of failing them. New informational fields: `workspaceKeyMatches`, `issuerKid` and `receiptBodyKind`.
