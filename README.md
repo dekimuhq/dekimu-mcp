@@ -2,7 +2,7 @@
 
 A local-first MCP server that gives any agent verifiable action receipts + reproducible GDPR checks.
 
-**Local-first, no telemetry, no network egress at runtime.**
+**Local-first, no telemetry.** The three core tools make no network calls; the optional `operate_capability` tool calls Dekimu Hub only when you configure an agent credential.
 
 ## Install
 
@@ -56,7 +56,7 @@ To anchor against Dekimu's trusted issuer (verifier domain + transparency log + 
 
 ### GDPR obligation ids
 
-`gdpr_obligation_check` reports each obligation under the ecosystem's canonical id — the same strings used by the public [Regulation-as-Code GDPR profile](https://github.com/dekimuhq/regulation-as-code) (manifest `gdpr` 1.2.0) and by Dekimu Hub. This server evaluates the subset a described activity can answer on its own:
+`gdpr_obligation_check` reports each obligation under the ecosystem's canonical id — the same strings used by the public [Regulation-as-Code GDPR profile](https://github.com/dekimuhq/regulation-as-code) (ids as in profile `gdpr` 1.3.0; the obligation logic here is a 1.2.0 snapshot) and by Dekimu Hub. This server evaluates the subset a described activity can answer on its own:
 
 | id | GDPR article | Met when |
 |---|---|---|
