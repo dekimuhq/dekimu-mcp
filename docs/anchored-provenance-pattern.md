@@ -5,9 +5,11 @@ provenance receipt for an MCP tool call. It is additive at the tool-result layer
 no change to the MCP transport, and no change to how the server registers or serves
 its tools.
 
-An anchored receipt proves **the tool call happened as recorded** — the verb that
-ran, over which committed inputs/result, under which authorization. It does **not**
-assert that the tool's result is correct or safe (provenance, not truth).
+An anchored receipt is the issuer's signed record of **the tool call as recorded** — the verb
+that ran, over which committed inputs/result, under which authorization. It shows the record
+has not been altered since signing, unless the key holder re-signed it. It does **not** show
+that the call happened as recorded, nor that the tool's result is correct or safe (provenance,
+not truth).
 
 ## Two modes
 

@@ -92,7 +92,7 @@ Configuration (all optional — unset ⇒ local mode, unchanged):
 
 The signing/anchoring keys live in the injected issuer, never in this server. Both integrations are loaded dynamically and degrade gracefully when absent. See [docs/anchored-provenance-pattern.md](docs/anchored-provenance-pattern.md).
 
-> **Scope:** an anchored receipt proves the tool call happened as recorded — **not** that the tool's result is correct or safe.
+> **Scope:** an anchored receipt is the issuer's signed record of the tool call. It shows the record has not been altered since signing, unless the key holder re-signed it. It does **not** show that the call happened as recorded, or that the tool's result is correct or safe.
 
 ## Development
 

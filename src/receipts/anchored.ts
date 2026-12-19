@@ -16,9 +16,9 @@
  * there, not here). An anchored envelope can then OPTIONALLY be wrapped as a W3C
  * Verifiable Credential for VC-native consumers.
  *
- * Provenance-not-truth: an AActR proves the tool call happened as recorded, never
- * that the tool's result is correct or safe — the same discipline as the local
- * receipt.
+ * Provenance-not-truth: an AActR is the issuer's signed record of the tool call. It
+ * does not show the call happened as recorded, nor that the tool's result is
+ * correct or safe — the same discipline as the local receipt.
  *
  * NO static private dependency: the issuer and the VC carrier are BOTH injected /
  * dynamically loaded (see anchored-issuer.ts + anchors-vc.ts). When neither is
