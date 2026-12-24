@@ -1,6 +1,6 @@
 {
   "name": "@dekimuhq/dekimu-mcp",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Verifiable-AI MCP server: mint and verify offline action receipts, run reproducible GDPR checks. Local-first, no telemetry.",
   "license": "MIT",
   "author": "Dekimu",
