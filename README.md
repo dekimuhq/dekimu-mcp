@@ -4,6 +4,8 @@ A local-first MCP server that gives any agent verifiable action receipts + repro
 
 **Local-first, no telemetry.** The three core tools make no network calls; the optional `operate_capability` tool calls Dekimu Hub only when you configure an agent credential.
 
+**Money movement (payments, transfers, refunds) is pending and not yet available to agents.**
+
 ## Install
 
 ```sh
