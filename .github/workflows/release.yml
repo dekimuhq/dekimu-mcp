@@ -39,8 +39,8 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          # 26.14.0 bundles npm 11.21.3 — trusted publishing needs >= 11.5.1.
-          node-version: 26.14.0
+          # 26.15.1 bundles npm 11.21.3 — trusted publishing needs >= 11.5.1.
+          node-version: 26.15.1
           registry-url: "https://registry.npmjs.org"
 
       - name: npm supports trusted publishing?
